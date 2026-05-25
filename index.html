@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <style>
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Diplomata&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fascinate&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
+/* ==================== MODRINTH STYLE NAVBAR ==================== */
+
+.navbar {
+  background: #ffffff !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.navbar-brand {
+  font-size: 28px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-logo {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+}
+
+.text-danger {
+  color: #22c55e !important;   /* Modrinth green */
+}
+
+/* Menu Links */
+.nav-link {
+  color: #374151 !important;
+  font-weight: 600;
+  font-size: 1.05rem;
+  padding: 8px 18px !important;
+  transition: all 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #22c55e !important;
+  background: #f3f4f6;
+  border-radius: 6px;
+}
+
+/* Hamburger Button */
+.navbar-toggler {
+  border: 2px solid #22c55e;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%2322c55e' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* Search Form */
+.form-control {
+  border-radius: 8px;
+  border: 2px solid #e5e7eb;
+}
+
+.form-control:focus {
+  border-color: #22c55e;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+}
+
+.btn-outline-success {
+  border-color: #22c55e;
+  color: #22c55e;
+  font-weight: 600;
+}
+
+.btn-outline-success:hover {
+  background: #22c55e;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    margin-top: 10px;
+  }
+}
+*{
+  box-sizing:border-box;
+  padding:0;
+  margin:0;
+}
+  .tugma{
+   color:white;
+   padding:20px;
+   background-color:red;
+   border:none;
+   font-weight:bold;
+   transition:0.6s ease;
+  }
+  .tugma:hover{
+    background-color:grey;
+    transform: ;
+  }
+  .container1{
+    width:100%;
+    background-color:gray;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column;
+    padding: 35px;
+  }
+.services{
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+.left{
+  width: 50%;
+}
+
+.left img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.right{
+  width: 50%;
+  background: red;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 60px;
+}
+
+.right h1{
+  font-size: 70px;
+  font-weight: 300;
+  margin-bottom: 30px;
+}
+
+.right h1 span{
+  font-weight: 700;
+}
+
+.right p{
+  max-width: 600px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.right button{
+  padding: 15px 40px;
+  border: none;
+  background: white;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.right button:hover{
+  background: black;
+  color: white;
+}
+.result-section{
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+}
+
+
+
+.result-left{
+  width: 50%;
+  background: #2d2d2d;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 70px;
+}
+
+.result-left h1{
+  font-size: 75px;
+  font-weight: 300;
+  line-height: 1.1;
+
+  margin-bottom: 35px;
+}
+
+.result-left h1 span{
+  font-weight: 700;
+}
+
+.result-left p{
+  max-width: 650px;
+  line-height: 1.8;
+
+  margin-bottom: 45px;
+}
+
+.result-left button{
+  padding: 18px 45px;
+
+  border: none;
+  background: #999;
+
+  color: white;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.result-left button:hover{
+  background: white;
+  color: black;
+}
+
+
+
+.result-right{
+  width: 50%;
+}
+
+.result-right img{
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f8f9fa;
+  padding: 60px 20px;
+}
+
+.advantages {
+  max-width: 1200px;
+  margin: 100px auto;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.section-title {
+  font-size: 3.2rem;
+  font-weight: 900;
+  color: #5eead4;
+  text-shadow: 0 0 15px #22d3ee;
+  margin-bottom: 70px;
+  letter-spacing: 3px;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px 30px;
+  margin-bottom: 70px;
+}
+
+.card {
+  background: linear-gradient(145deg, #1f2937, #111827);
+  border: 3px solid #22d3ee;
+  border-radius: 12px;
+  padding: 40px 25px;
+  box-shadow: 0 10px 30px rgba(34, 211, 238, 0.15);
+  transition: all 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-15px) scale(1.03);
+  border-color: #67e8f9;
+  box-shadow: 0 20px 40px rgba(34, 211, 238, 0.35);
+}
+
+.icon-circle {
+  width: 100px;
+  height: 100px;
+  background: #eab308;
+  border: 6px solid #1e2937;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 25px;
+  font-size: 48px;
+  box-shadow: 0 8px 25px rgba(234, 179, 8, 0.5);
+}
+
+.card h3 {
+  font-size: 1.55rem;
+  color: #67e8f9;
+  margin-bottom: 16px;
+}
+
+.card p {
+  color: #cbd5e1;
+  line-height: 1.75;
+  font-size: 1.05rem;
+}
+
+.read-more {
+  background: #22d3ee;
+  color: #0f172a;
+  border: none;
+  padding: 18px 65px;
+  font-size: 1.25rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.read-more:hover {
+  background: #67e8f9;
+  transform: scale(1.08);
+}
+
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2.5rem;
+  }
+}
+</style>
+  <body>
+ <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img class="navbar-logo me-2" style="width:50px" src="https://upload.wikimedia.org/wikipedia/commons/3/38/Modrinth_Logo.webp" alt="Modrinth">
+      <span class="text-danger fw-bold">MODRINTH
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Mods</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Community</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://i.ytimg.com/vi/YlrHlkp8xtA/maxresdefault.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-md-block">
+        <h3 class="fw-bold text-white" style="font-family:Archivo Black;">Bizning zo'r modlar</h3>
+        <p class="fw-bold">Bu modlar bilan siz zerikmaysiz degan umiddamiz</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://cdn-raw.modrinth.com/app-landing/cobblemon.webp" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Second slide label</h5>
+        <p>Some representative placeholder content for the second slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://i.ytimg.com/vi/2ZX8PYixFEI/maxresdefault.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Third slide label</h5>
+        <p>Some representative placeholder content for the third slide.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<div class="container1">
+<h1 class="text-center text-white" style="font-family:Henny Penny;"><span class="fw-bold">Biz xaqimizda</span> <span class="fw-light">qisqacha malumot</span></h1>
+<p class="text-center fs-5 text-white">Bizning saytda turli xil modlarni topa olasiz bu modlar orginal modlar bo'lib ularning egalarini nomlariham, yozilgan</p>
+<button class="tugma">Ko'proq o'qish</button>
+</div>
+<section class="services">
+  <div class="left">
+    <img src="https://cdn.apexminecrafthosting.com/img/uploads/2023/08/18153040/Blog_and_Social_Modrinth_Blog_Post_Thumbnail.png" alt="modrinth">
+  </div>
+
+  <div class="right">
+    <h1>ENG ZO'R <span>SERVIS</span></h1>
+
+    <p>
+      Biz 10 yildan beri minecraft playerlarga modlarni yetqazib beramiz bizda harbir modning 1-versiyasidam oxirgi versiyalarigacha bor
+    </p>
+
+    <button>Ko'proq bilish</button>
+  </div>
+</section>
+<section class="result-section">
+
+  <div class="result-left">
+
+    <h1>
+      100% ORGINAL <br>
+      <span>MAXSULOTLAR</span>
+    </h1>
+
+    <p>
+   Bu yerda fake modlar yo'q agar etibor bilan qarasangiz modni pastida by frinkjey deb yozilgan yani bu modning egasining nomi
+    </p>
+
+    <button>Ko'proq bilish</button>
+
+  </div>
+
+  <div class="result-right">
+    <img src="https://cdn-raw.modrinth.com/app-landing/cobblemon-launcher.webp" alt="isbot">
+  </div>
+
+</section>
+  <section class="advantages">
+  <h2 class="section-title">Bizning Afzalliglarimiz</h2>
+  
+  <div class="cards-container">
+    
+    <div class="card">
+      <div class="icon-circle">⛏️</div>
+      <h3>ALL MODS</h3>
+      <p>Har qanday mod uchun yuqori sifatli support va optimallashtirish xizmatlari.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon-circle">🔧</div>
+      <h3>FAST UPDATES</h3>
+      <p>Yangi Minecraft versiyalari chiqishi bilan modlaringizni tez yangilab beramiz.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon-circle">🛡️</div>
+      <h3>PERFORMANCE</h3>
+      <p>Modlaringizni optimallashtirib, o'yinni silliq va tez ishlatishga yordam beramiz.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon-circle">🌍</div>
+      <h3>COMMUNITY</h3>
+      <p>Modrinth hamjamiyati uchun maxsus yechimlar va professional yondashuv.</p>
+    </div>
+
+  </div>
+
+  <button class="read-more">READ MORE</button>
+</section>
+  
