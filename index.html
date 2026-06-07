@@ -142,7 +142,8 @@
 .left img{
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  background: #000;
 }
 
 .right{
@@ -256,8 +257,8 @@
 .result-right img{
   width: 100%;
   height: 100%;
-
-  object-fit: cover;
+  object-fit: contain;
+  background: #000;
 }
 * {
   margin: 0;
@@ -359,7 +360,7 @@ body {
   }
 }
 </style>
-  <body>
+  <body id="top">
  <nav class="navbar navbar-expand-lg bg-body-tertiary">
   <div class="container-fluid">
     
@@ -374,10 +375,10 @@ body {
 
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Mods</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Community</a></li>
+        <li class="nav-item"><a class="nav-link active" href="#top">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#mods">Mods</a></li>
+        <li class="nav-item"><a class="nav-link" href="#community">Community</a></li>
       </ul>
     </div>
   </div>
@@ -423,9 +424,9 @@ body {
 <div class="container1">
 <h1 class="text-center text-white" style="font-family:Henny Penny;"><span class="fw-bold">Biz xaqimizda</span> <span class="fw-light">qisqacha malumot</span></h1>
 <p class="text-center fs-5 text-white">Bizning saytda turli xil modlarni topa olasiz bu modlar orginal modlar bo'lib ularning egalarini nomlariham, yozilgan</p>
-<button class="tugma">Ko'proq o'qish</button>
+<button class="tugma" onclick="window.scrollTo({top:0,behavior:'smooth'})">Ko'proq o'qish</button>
 </div>
-<section class="services">
+<section id="services" class="services">
   <div class="left">
     <img src="https://cdn.apexminecrafthosting.com/img/uploads/2023/08/18153040/Blog_and_Social_Modrinth_Blog_Post_Thumbnail.png" alt="modrinth">
   </div>
@@ -437,10 +438,10 @@ body {
       Biz 10 yildan beri minecraft playerlarga modlarni yetqazib beramiz bizda harbir modning 1-versiyasidam oxirgi versiyalarigacha bor
     </p>
 
-    <button>Ko'proq bilish</button>
+    <button onclick="window.scrollTo({top:0,behavior:'smooth'})">Ko'proq bilish</button>
   </div>
 </section>
-<section class="result-section">
+<section id="mods" class="result-section">
 
   <div class="result-left">
 
@@ -453,7 +454,7 @@ body {
    Bu yerda fake modlar yo'q agar etibor bilan qarasangiz modni pastida by frinkjey deb yozilgan yani bu modning egasining nomi
     </p>
 
-    <button>Ko'proq bilish</button>
+    <button onclick="window.scrollTo({top:0,behavior:'smooth'})">Ko'proq bilish</button>
 
   </div>
 
@@ -462,7 +463,7 @@ body {
   </div>
 
 </section>
-  <section class="advantages">
+  <section id="community" class="advantages">
   <h2 class="section-title">Bizning Afzalliglarimiz</h2>
   
   <div class="cards-container">
@@ -493,6 +494,6 @@ body {
 
   </div>
 
-  <button class="read-more">READ MORE</button>
+  <button class="read-more" onclick="window.scrollTo({top:0,behavior:'smooth'})">READ MORE</button>
 </section>
   
